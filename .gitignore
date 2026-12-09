@@ -1,0 +1,30 @@
+# Bytecode e caches do Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Empacotamento e distribuição
+build/
+dist/
+*.egg-info/
+
+# Cache de síntese MIDI/KAR e arquivos temporários
+assets/songs/.cache/
+*.tmp
+
+# Arquivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Documentação e materiais publicados separadamente
+docs/
+figuras/
+audicao_real/

@@ -1,0 +1,89 @@
+{
+  "schema_version": "0.1",
+  "song_id": "demo-pds-01",
+  "title": "Melodia de Demonstração PDS",
+  "duration_s": 16.2,
+  "tuning_a4_hz": 440.0,
+  "notes": [
+    {
+      "start_s": 1.2,
+      "end_s": 1.8,
+      "midi_note": 60
+    },
+    {
+      "start_s": 1.8,
+      "end_s": 2.4,
+      "midi_note": 62
+    },
+    {
+      "start_s": 2.4,
+      "end_s": 3.0,
+      "midi_note": 64
+    },
+    {
+      "start_s": 3.0,
+      "end_s": 4.2,
+      "midi_note": 67
+    },
+    {
+      "start_s": 4.8,
+      "end_s": 5.4,
+      "midi_note": 69
+    },
+    {
+      "start_s": 5.4,
+      "end_s": 6.0,
+      "midi_note": 67
+    },
+    {
+      "start_s": 6.0,
+      "end_s": 6.6,
+      "midi_note": 64
+    },
+    {
+      "start_s": 6.6,
+      "end_s": 7.8,
+      "midi_note": 62
+    },
+    {
+      "start_s": 8.4,
+      "end_s": 9.0,
+      "midi_note": 64
+    },
+    {
+      "start_s": 9.0,
+      "end_s": 9.6,
+      "midi_note": 65
+    },
+    {
+      "start_s": 9.6,
+      "end_s": 10.2,
+      "midi_note": 67
+    },
+    {
+      "start_s": 10.2,
+      "end_s": 11.4,
+      "midi_note": 64
+    },
+    {
+      "start_s": 12.0,
+      "end_s": 12.6,
+      "midi_note": 62
+    },
+    {
+      "start_s": 12.6,
+      "end_s": 13.2,
+      "midi_note": 64
+    },
+    {
+      "start_s": 13.2,
+      "end_s": 13.8,
+      "midi_note": 62
+    },
+    {
+      "start_s": 13.8,
+      "end_s": 15.6,
+      "midi_note": 60
+    }
+  ]
+}
